@@ -74,8 +74,6 @@ If any question, please email to messi.qp711@gmail.com.
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1145/3543507.3583367) · [Google Scholar](https://scholar.google.com/scholar?q=%22Cross-Modality+Mutual+Learning+for+Enhancing+Smart+Contract+Vulnerability+Detection+on+Bytecode%22)
 
 ```bibtex
