@@ -72,3 +72,17 @@ If any question, please email to messi.qp711@gmail.com.
 ### Reference
 1. Zhuang, Yuan and Liu, Zhenguang and Qian, Peng, et al. Smart Contract Vulnerability Detection using Graph Neural Network. IJCAI, 2020. [GNNSCVulDetector](https://github.com/Messi-Q/GNNSCVulDetector)
 
+## Citation
+
+If you use this work, please cite the [paper](https://doi.org/10.1145/3543507.3583367).
+
+```bibtex
+@inproceedings{qian2023cross,
+  title = {Cross-Modality Mutual Learning for Enhancing Smart Contract Vulnerability Detection on Bytecode},
+  author = {Qian, Peng and Liu, Zhenguang and Yin, Yifang and He, Qinming},
+  booktitle = {Proceedings of the ACM Web Conference 2023},
+  year = {2023},
+  pages = {2220--2229},
+  doi = {10.1145/3543507.3583367}
+}
+```
