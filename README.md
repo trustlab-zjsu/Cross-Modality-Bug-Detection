@@ -74,15 +74,16 @@ If any question, please email to messi.qp711@gmail.com.
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1145/3543507.3583367).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.1145/3543507.3583367) · [Google Scholar](https://scholar.google.com/scholar?q=%22Cross-Modality+Mutual+Learning+for+Enhancing+Smart+Contract+Vulnerability+Detection+on+Bytecode%22)
 
 ```bibtex
 @inproceedings{qian2023cross,
-  title = {Cross-Modality Mutual Learning for Enhancing Smart Contract Vulnerability Detection on Bytecode},
-  author = {Qian, Peng and Liu, Zhenguang and Yin, Yifang and He, Qinming},
-  booktitle = {Proceedings of the ACM Web Conference 2023},
-  year = {2023},
-  pages = {2220--2229},
-  doi = {10.1145/3543507.3583367}
+  title={Cross-modality mutual learning for enhancing smart contract vulnerability detection on bytecode},
+  author={Qian, Peng and Liu, Zhenguang and Yin, Yifang and He, Qinming},
+  booktitle={Proceedings of the ACM web conference 2023},
+  pages={2220--2229},
+  year={2023}
 }
 ```
